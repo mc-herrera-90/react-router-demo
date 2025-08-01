@@ -1,0 +1,29 @@
+{
+  "diseño-web": {
+    "titulo": "🎨 Diseño Web",
+    "descripcion": "Creamos sitios web modernos, responsivos y visualmente atractivos para tu marca o negocio.",
+    "beneficios": [
+      "Diseño adaptable a móviles y tablets",
+      "Optimización para velocidad de carga",
+      "Fácil mantenimiento y escalabilidad"
+    ]
+  },
+  "ecommerce": {
+    "titulo": "🛒 E-commerce",
+    "descripcion": "Desarrollamos plataformas de comercio electrónico seguras y rápidas para impulsar tus ventas.",
+    "beneficios": [
+      "Integración con pasarelas de pago",
+      "Panel de administración personalizado",
+      "Soporte para múltiples productos y categorías"
+    ]
+  },
+  "seo": {
+    "titulo": "🚀 SEO",
+    "descripcion": "Mejoramos tu visibilidad en motores de búsqueda para que más clientes te encuentren.",
+    "beneficios": [
+      "Auditoría técnica SEO",
+      "Optimización de contenido",
+      "Estrategias de posicionamiento orgánico"
+    ]
+  }
+}
