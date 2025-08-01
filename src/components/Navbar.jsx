@@ -6,8 +6,11 @@ export default function Navbar() {
             <Link to="/" style={{ marginRight: '1rem', color: '#fff'}}>
                 Inicio
             </Link>
-            <Link to="/about" style={{ color: '#fff'}}>
+            <Link to="/about" style={{ marginRight: '1rem', color: '#fff'}}>
                 Acerca de
+            </Link>
+            <Link to="/contact" style={{ color: '#fff'}}>
+                Contacto
             </Link>
         </nav>
     )
