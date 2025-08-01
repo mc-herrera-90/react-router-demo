@@ -1,12 +1,13 @@
 import { Routes, Route } from 'react-router-dom'
 import Home from './pages/Home'
 import About from './pages/About'
+import Contact from './pages/Contact'
+import Thanks from './pages/Thanks'
 import NotFound from './pages/NotFound'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 
 function App() {
-
 
   return (
     <>
@@ -14,7 +15,9 @@ function App() {
     <Routes>
       <Route path="/" element={<Home/>}/>      
       <Route path="/about" element={<About/>}/>      
-      <Route path="*" element={<NotFound/>}/>      
+      <Route path="/contact" element={<Contact/>}/>      
+      <Route path="/thanks" element={<Thanks/>}/>      
+      <Route path="*" element={<NotFound/>}/>  
     </Routes>
     <Footer />
     </>
